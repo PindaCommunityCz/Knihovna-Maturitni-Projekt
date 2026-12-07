@@ -128,6 +128,11 @@ VALUES
 ('J. R. R.', 'Tolkien', '1892-01-03', 'Britská'),
 ('J. K.', 'Rowling', '1965-07-31', 'Britská');
 
+INSERT INTO users
+(username, first_name, last_name, email, password_hash, role)
+VALUES
+('matula', 'Jan', 'Matula', 'jan.matula@email.cz', 'heslo123', 'USER'),
+('janda', 'Petr', 'Janda', 'petr.janda@email.cz', 'heslo123', 'USER');
 
 
 
